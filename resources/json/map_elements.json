@@ -1,0 +1,156 @@
+[
+    {
+        "name": "GRASS",
+        "name_displayed": "de l'herbe",
+        "actions": ["OBSERVE"],
+        "tools": [],
+        "image_path": "grass.png",
+        "can_be_cross": true
+    },
+    {
+        "name": "TREE",
+        "name_displayed": "un arbre",
+        "actions": ["SHAKE", "CLIMB", "OBSERVE"],
+        "tools": ["AXE", "SAW", "MAGNIFING_GLASS"
+        ],
+        "image_path": "arbre.png",
+        "can_be_cross": false
+    },
+    {
+        "name": "FLOWERS",
+        "name_displayed": "des fleurs",
+        "actions": ["OBSERVE"],
+        "tools": ["MAGNIFING_GLASS"],
+        "image_path": "fleurs.png",
+        "can_be_cross": false
+
+    },
+    {
+        "name": "LEAVES",
+        "name_displayed": "des feuilles mortes",
+        "actions": ["SEARCH", "OBSERVE"],
+        "tools": [],
+        "image_path": "leaves.png",
+        "can_be_cross": true        
+    },
+    {
+        "name": "MUD",
+        "name_displayed": "de la boue",
+        "actions": ["OBSERVE"],
+        "tools": [],
+        "image_path": "mud.png",
+        "can_be_cross": true        
+    },
+    {
+        "name": "PEBBLES",
+        "name_displayed": "des galets",
+        "actions": ["SEARCH", "OBSERVE"],
+        "tools": [],
+        "image_path": "pebbles.png",
+        "can_be_cross": true       
+    },
+    {
+        "name": "ROCK",
+        "name_displayed": "une roche",
+        "actions": ["OBSERVE"],
+        "tools": [],
+        "image_path": "rock.png",
+        "can_be_cross": false        
+    },
+    {
+        "name": "RUSHES",
+        "name_displayed": "du jonc",
+        "actions": ["OBSERVE"],
+        "tools": [],
+        "image_path": "rushes.png",
+        "can_be_cross": false        
+    },
+    {
+        "name": "TRUNK",
+        "name_displayed": "un tronc d'arbre",
+        "actions": ["OBSERVE"],
+        "tools": [],
+        "image_path": "trunk.png",
+        "can_be_cross": false        
+    },
+    {
+        "name": "FLAQUE",
+        "name_displayed": "une flaque d'eau",
+        "actions": ["OBSERVE"],
+        "tools": [],
+        "image_path": "flaque.png",
+        "can_be_cross": true      
+    },
+    {
+        "name": "MER",
+        "name_displayed": "une étendue d'eau",
+        "actions": ["OBSERVE"],
+        "tools": [],
+        "image_path": "mer.png",
+        "can_be_cross": false        
+    },
+    {
+        "name": "BUISSON",
+        "name_displayed": "un buisson",
+        "actions": ["OBSERVE", "SEARCH", "SEARCH"],
+        "tools": [],
+        "image_path": "buisson.png",
+        "can_be_cross": false        
+    },
+    {
+        "name": "LABO",
+        "name_displayed": "une partie du labo",
+        "actions": [],
+        "tools": [],
+        "image_path": "labo.png",
+        "can_be_cross": false
+    },
+    {
+        "name": "LABO_W",
+        "name_displayed": "une partie du labo",
+        "actions": [],
+        "tools": [],
+        "image_path": "labo_w.png",
+        "can_be_cross": false
+    },
+    {
+        "name": "LABO_NW",
+        "name_displayed": "une partie du labo",
+        "actions": [],
+        "tools": [],
+        "image_path": "labo_nw.png",
+        "can_be_cross": false
+    },
+    {
+        "name": "LABO_NE",
+        "name_displayed": "une partie du labo",
+        "actions": [],
+        "tools": [],
+        "image_path": "labo_ne.png",
+        "can_be_cross": false
+    },
+    {
+        "name": "LABO_SE",
+        "name_displayed": "une partie du labo",
+        "actions": [],
+        "tools": [],
+        "image_path": "labo_se.png",
+        "can_be_cross": false
+    },
+    {
+        "name": "LABO_SW",
+        "name_displayed": "une partie du labo",
+        "actions": [],
+        "tools": [],
+        "image_path": "labo_sw.png",
+        "can_be_cross": false
+    },
+    {
+        "name": "LABO_ENTRANCE",
+        "name_displayed": "l'entrée du labo",
+        "actions": [],
+        "tools": [],
+        "image_path": "labo_entrance.png",
+        "can_be_cross": false
+    }
+]

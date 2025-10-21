@@ -1,0 +1,149 @@
+\documentclass{article}
+\usepackage[utf8]{inputenc}
+\usepackage{pgfgantt}
+\usepackage{amssymb}
+
+\title{Rapport préliminaire : Jeu interactif en OCaml}
+\author{Victoria Batantou\and Laure Hamme}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}
+
+Notre projet est un jeu vidéo ayant pour objectif l'apprentissage de la classification phylogénétique. Le projet consiste en la création d'un jeu interactif développé en OCaml, structuré en deux parties distinctes : le \textbf{mode exploration} et le \textbf{mode laboratoire}.
+
+\paragraph{Mode exploration} Dans le ce mode, le joueur évolue sur une carte 2D composée de divers environnements tels que des forêts, des déserts et d'autres paysages variés. Durant ses déplacements, le joueur peut trouver différents outils pour examiner les objets présents dans ces zones et découvrir ainsi de nouvelles espèces. Au fur et à mesure que le joueur identifie ces espèces, des zones supplémentaires de la carte deviennent accessibles, élargissant les possibilités d'exploration et de découvertes.
+
+\paragraph{Mode Laboratoire }Le laboratoire permet une étude approfondie des espèces découvertes. Le joueur peut placer chaque espèce en observation afin d'en découvrir progressivement les caractéristiques détaillées. Il doit également attribuer un nom à chaque espèce. L’ADN, constituant l'identité unique de l’espèce, reste toutefois fixe et immuable. Une fois ces informations complétées, l'espèce est officiellement enregistrée dans le jeu.
+
+Après enregistrement, l'espèce peut être intégrée à un arbre phylogénétique interactif. Initialement, seule une insertion manuelle est proposée : le joueur visualise l'arbre et choisit précisément l'endroit d'insertion. Des algorithmes d'intégration automatique sont progressivement débloqués.
+
+Le laboratoire offre aussi une interface de visualisation interactive des découvertes du joueur. Il est possible de choisir une espèce comme racine de l'arbre à afficher, avec une coloration dynamique des branches et des nœuds selon des critères tels que le groupe taxonomique ou le degré d'évolution. Enfin, le joueur peut sélectionner plusieurs espèces afin de visualiser clairement leurs ancêtres communs grâce à un algorithme de parcours d'arbre, mettant en évidence les relations évolutives.
+
+\paragraph{}Ce projet sera considéré comme réussi s’il offre une expérience fluide, immersive et éducative, alliant exploration captivante, gestion intuitive des découvertes biologiques et visualisation claire des arbres phylogénétiques.
+
+\subsection{Métrique de succès }
+
+Réussite dans l'exploration et la découverte fonctionnelle de nouvelles espèces.
+Intégration efficace et sans erreur des espèces à l'arbre phylogénétique.
+Déblocage progressif réussi des nouvelles zones de la carte.
+Clarté et efficacité du mode de visualisation interactif.
+
+\section{Implémentation}
+
+\subsection{Méthodologie}
+Nous réalisons ce projet de manière incrémentale en structurant notre code en modules clairs. Nous avons d'abord conçu les structures fondamentales en OCaml, puis implémenté progressivement l'interface graphique avec Raylib. Chaque fonctionnalité (exploration, gestion du laboratoire, arbre phylogénétique) est développée et testée indépendamment avant intégration complète. Nous utilisons Git pour le suivi du code et la gestion des versions.
+
+\subsection{Logiciel déjà codé }
+À ce stade, nous avons implémenté les éléments suivants : \\
+
+\textbf{Structure de base du jeu :} \\ 
+- Une interface graphique fonctionnelle utilisant la bibliothèque Raylib. \\
+- Un personnage contrôlable au clavier, évoluant dans un environnement généré dynamiquement. \\
+- Un système d’inventaire pour collecter et stocker des outils trouvés durant l’exploration. \\
+
+\textbf{Gestion des données :} \\ 
+- Sauvegarde et chargement de l’inventaire et des outils présents sur la carte grâce à la bibliothèque Yojson. \\
+
+
+\textbf{Représentation et interaction de base :} \\
+- Affichage graphique des éléments du jeu : grille, obstacles, objets, personnages. \\
+- Gestion de l'interaction joueur-environnement (déplacement, ramassage d'objets, détection d'obstacles).
+
+\subsection{Modules et structure du code}
+Le projet est organisé en modules distincts pour assurer une structure claire et faciliter la maintenance :\\
+\fbox {\texttt{Types}} : Définitions des espèces, outils, arbres phylogénétiques et structures associées. \\
+\fbox {\texttt{Json} }: Sauvegarde et chargement des données via JSON. \\
+\fbox {\texttt{Jeu}} : Gestion exploration, découverte des espèces, déblocage des algorithmes et intégration dans l'arbre. \\
+\fbox {\texttt{Graphic}} : Affichage graphique et interaction utilisateur via Raylib.\\
+\fbox {\texttt{Main} }: Initialisation, gestion de la boucle principale et événements utilisateur.\\
+\fbox {\texttt{Phylo}} (non implémenté) : Algorithmes d'ajout d'espèces dans l'arbre phylogénétique.\\
+
+
+\subsection{Représentation des données }
+
+Stockage dans des fichiers JSON. \\
+Carte représentée par une grille d’environnements explorables. \\
+Espèces : ADN unique, caractéristiques et nom. \\
+Arbre phylogénétique : structure hiérarchique des relations évolutives.
+
+\subsection{Technologies utilisées }
+
+\begin{itemize}
+\item OCaml pour la logique du jeu et la gestion des données.
+\item Raylib pour l'affichage graphique interactif.
+\item Yojson pour le stockage persistant (JSON).
+\end{itemize}
+
+\section{Jalons}
+
+\subsection{Tâches à réaliser/terminées }
+\textbf{Mode exploration} 
+\begin{itemize}
+  \item[\checkmark] Mise en place initiale du projet (environnement OCaml, Raylib).
+  \item[\checkmark]  Carte interactive, déplacements fonctionnels.
+  \item[\checkmark]  Gestion des obstacles, inventaire fonctionnel avec sauvegarde et chargement JSON.
+  \item[\checkmark]  Génération des environnements aléatoires et outils à trouver.
+  \item[$\square$] Implémentation complète des mécanismes d’exploration (découverte des espèces avec outils).
+  \item[$\square$] Déblocage progressif des zones selon les espèces trouvées. 
+\end{itemize}
+\textbf{Mode laboratoire} 
+\begin{itemize}
+  \item[$\square$] Interface du mode laboratoire.
+  \item[$\square$] Observation et enregistrement des espèces découvertes.
+  \item[$\square$]Implémentation de la structure de l'arbre phylogénétique (types et affichage graphique clair).
+  \item[$\square$] Implémentation de l'ajout manuel puis automatique(algorithme) à l'arbre phylogénétique.
+  \item[$\square$] Visualisation interactive de l’arbre, avec coloration selon des critères.
+  \item[$\square$]Fonctionnalité d’affichage des ancêtres communs : \\
+- Sélection multiple d'espèces par l’utilisateur. \\
+- Algorithme de parcours (en profondeur ou autre) pour déterminer l’arbre minimal reliant ces espèces. \\
+- Affichage clair de l’ancêtre commun.
+\end{itemize}
+
+\textbf{Tâches transverses} 
+\begin{itemize}
+    \item[\checkmark] Structure du projet en modules clairs : Types, JSON, Jeu, Graphic,  Main, Phylo.
+  \item[\checkmark] Sauvegarde et chargement robuste (JSON).
+  \item[$\square$] Optimisations finales, tests approfondis.
+\end{itemize}
+
+\subsection{Organisation temporelle}
+
+\definecolor{taskcolor}{RGB}{253,154,94}
+\definecolor{monthcolor}{RGB}{16,121,16}
+\definecolor{yearcolor}{RGB}{212,154,24}
+
+\vspace{1em}
+
+\begin{ganttchart}[bar/.style={fill=taskcolor},
+    title label font=\sffamily\bfseries\color{white},
+    title left shift=.1,
+    title right shift=-.1,
+    title height=0.7,
+    y unit chart=0.5cm,
+    x unit=0.7cm,
+    milestone label font=\footnotesize,
+    group label font=\footnotesize,
+    bar label font=\footnotesize]{1}{10}
+
+    \gantttitle[title/.style={fill=yearcolor}]{Objectifs}{10} \\
+    \gantttitlelist[title/.style={fill=monthcolor}]{1,...,10}{1} \\
+
+    \ganttbar{Mise en place initiale, structure des modules, types de base}{1}{1} \\
+    \ganttbar{Interface graphique, carte interactive, déplacement}{2}{3} \\
+    \ganttbar{Génération aléatoire des environnements, gestion obstacles}{3}{3} \\
+    \ganttbar{Intégration outils, inventaire fonctionnel, sauvegarde JSON}{4}{4} \\
+    \ganttbar{Mode exploration complet (découverte d'espèces)}{5}{6} \\
+    \ganttbar{Gestion progression (déblocage zones)}{6}{6} \\
+    \ganttbar{Début mode Labo (interface, observation, nommage)}{7}{8} \\
+    \ganttbar{Arbre phylogénétique (ajout manuel, algorithmes)}{8}{8} \\
+    \ganttbar{Finalisation visualisation (coloration, ancêtres communs)}{8}{10} \\
+    \ganttbar{Optimisations finales, tests et corrections}{10}{10} \\
+
+\end{ganttchart}
+
+
+
+\end{document}

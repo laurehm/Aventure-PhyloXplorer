@@ -1,0 +1,11 @@
+{
+    "map_count": 6,
+    "screen_width": 1300,
+    "screen_height": 700,
+    "grille_width": 13,
+    "grille_height": 7,
+    "taille_case": 100,
+    "fps" : 60,
+    "speed_modifier": 0.5,
+    "frames_speed": 8
+}

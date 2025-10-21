@@ -1,0 +1,235 @@
+{
+    "id": 1,
+    "width": 15,
+    "height": 8,
+    "background_color": {
+        "r": 138, 
+        "g": 185,
+        "b": 127
+    },
+    "elements": [
+        {
+            "name": "GRASS",
+            "locations": [
+                {"x":5, "y":0},
+                {"x":6, "y":0},
+                {"x":6, "y":1}
+            ]
+        },
+        {
+            "name": "TREE",
+            "locations": [
+                {"x":0, "y":0},
+                {"x":1, "y":0},
+                {"x":8, "y":0},
+                {"x":8, "y":1},
+                {"x":9, "y":1},
+                {"x":10, "y":1},
+                {"x":9, "y":2},
+                {"x":12, "y":4},
+                {"x":7, "y":5},
+                {"x":11, "y":5},
+                {"x":12, "y":5},
+                {"x":0, "y":6},
+                {"x":1, "y":6},
+                {"x":6, "y":6},
+                {"x":7, "y":6},
+                {"x":11, "y":6},
+                {"x":12, "y":6}
+
+            ]
+        },
+        {
+            "name": "FLOWERS",
+            "locations": [
+                {"x":9, "y":0},
+				{"x":2, "y":1},
+				{"x":3, "y":1},
+				{"x":3, "y":2},
+				{"x":8, "y":2},
+				{"x":3, "y":4},
+				{"x":2, "y":5},
+				{"x":3, "y":5},
+				{"x":8, "y":5}
+            ]
+        },
+        {
+            "name": "LEAVES",
+            "locations": [
+				{"x":10, "y":2},
+				{"x":2, "y":6}
+            ]
+        },
+        {
+            "name": "TRUNK",
+            "locations": [
+				{"x":12, "y":0},
+				{"x":8, "y":6}
+            ]
+        },
+        {
+            "name": "LABO",
+            "locations": [
+                {"x":1, "y":2},
+				{"x":1, "y":3},
+				{"x":1, "y":4}
+            ]
+        },
+        {
+            "name": "LABO_W",
+            "locations": [
+                {"x":0, "y":2},
+				{"x":0, "y":3},
+				{"x":0, "y":4}
+            ]
+        },
+        {
+            "name": "LABO_NW",
+            "locations": [
+                {"x":0, "y":1}
+            ]
+        },
+        {
+            "name": "LABO_NE",
+            "locations": [
+                {"x":1, "y":1},
+                {"x":2, "y":2}
+            ]
+        },
+        {
+            "name": "LABO_SE",
+            "locations": [
+                {"x":2, "y":4},  
+                {"x":1, "y":5}              
+            ]
+        },
+        {
+            "name": "LABO_SW",
+            "locations": [
+                {"x":0, "y":5}
+            ]
+        },
+        {
+            "name": "LABO_ENTRANCE",
+            "locations": [
+                {"x":2, "y":3}
+            ]
+        }
+    ],
+    "exit_locations": [
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 2, "y": 0},
+            "to": {"x": 2, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 3, "y": 0},
+            "to": {"x": 3, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 4, "y": 0},
+            "to": {"x": 4, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 5, "y": 0},
+            "to": {"x": 5, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 6, "y": 0},
+            "to": {"x": 6, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 7, "y": 0},
+            "to": {"x": 7, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 10, "y": 0},
+            "to": {"x": 10, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 11, "y": 0},
+            "to": {"x": 11, "y": 6}
+        },
+        {
+            "to_map_id": 2,
+            "direction": "NORD",
+            "from": {"x": 12, "y": 0},
+            "to": {"x": 12, "y": 6}
+        },
+        {
+            "to_map_id": 3,
+            "direction": "SUD",
+            "from": {"x": 2, "y": 6},
+            "to": {"x": 2, "y": 0}
+        },
+        {
+            "to_map_id": 3,
+            "direction": "SUD",
+            "from": {"x": 3, "y": 6},
+            "to": {"x": 3, "y": 0}
+        },
+        {
+            "to_map_id": 3,
+            "direction": "SUD",
+            "from": {"x": 4, "y": 6},
+            "to": {"x": 4, "y": 0}
+        },
+        {
+            "to_map_id": 3,
+            "direction": "SUD",
+            "from": {"x": 5, "y": 6},
+            "to": {"x": 5, "y": 0}
+        },
+        {
+            "to_map_id": 3,
+            "direction": "SUD",
+            "from": {"x": 8, "y": 6},
+            "to": {"x": 8, "y": 0}
+        },
+        {
+            "to_map_id": 3,
+            "direction": "SUD",
+            "from": {"x": 9, "y": 6},
+            "to": {"x": 9, "y": 0}
+        },
+        {
+            "to_map_id": 3,
+            "direction": "SUD",
+            "from": {"x": 10, "y": 6},
+            "to": {"x": 10, "y": 0}
+        },
+        {
+            "to_map_id": 4,
+            "direction": "EST",
+            "from": {"x": 12, "y": 1},
+            "to": {"x": 0, "y": 1}
+        },
+        {
+            "to_map_id": 4,
+            "direction": "EST",
+            "from": {"x": 12, "y": 2},
+            "to": {"x": 0, "y": 2}
+        },
+        {
+            "to_map_id": 4,
+            "direction": "EST",
+            "from": {"x": 12, "y": 3},
+            "to": {"x": 0, "y": 3}
+        }
+    ]
+}

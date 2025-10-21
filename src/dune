@@ -1,0 +1,4 @@
+(executable
+ (public_name batantou_hamme_pprog_2024)
+ (name main)
+ (libraries raygui raylib yojson))

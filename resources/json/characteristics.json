@@ -1,0 +1,357 @@
+{
+  "characteristics": {
+    "physical": [
+      {
+        "sub_category": "taille",
+        "items": [
+          {
+            "id": "HEIGHT_BETWEEN_0_AND_1_CM",
+            "desc": "taille entre 0 et 1 cm"
+          },
+          {
+            "id": "HEIGHT_BETWEEN_1_AND_5_CM",
+            "desc": "taille entre 1 et 5 cm"
+          },
+          {
+            "id": "HEIGHT_BETWEEN_5_AND_10_CM",
+            "desc": "taille entre 5 et 10 cm"
+          },
+          {
+            "id": "HEIGHT_BETWEEN_10_AND_20_CM",
+            "desc": "taille entre 10 et 20 cm"
+          },
+          {
+            "id": "HEIGHT_BETWEEN_20_AND_50_CM",
+            "desc": "taille entre 20 et 50 cm"
+          }
+        ]
+      },
+      {
+        "sub_category": "jambes",
+        "items": [
+          {
+            "id": "WALKING_LEGS",
+            "desc": "pattes marcheuses"
+          },
+          {
+            "id": "CLIMBING_LEGS",
+            "desc": "pattes grimpeuses"
+          },
+          {
+            "id": "JUMPING_LEGS",
+            "desc": "pattes sauteuses"
+          },
+          {
+            "id": "RAPTORIAL_LEGS",
+            "desc": "pattes raptoriales"
+          },
+          {
+            "id": "SENSORY_LEGS",
+            "desc": "pattes sensorielles"
+          }
+        ]
+      },
+      {
+        "sub_category": "ailes",
+        "items": [
+          {
+            "id": "NO_WING",
+            "desc": "pas d'ailes"
+          },
+          {
+            "id": "REDUCED_WINGS",
+            "desc": "ailes réduites"
+          },
+          {
+            "id": "MEMBRANOUS_WINGS",
+            "desc": "ailes membraneuses"
+          },
+          {
+            "id": "SCALED_WINGS",
+            "desc": "ailes à écailles"
+          },
+          {
+            "id": "ELYTRONS_WINGS",
+            "desc": "\"ailes\" élytres"
+          },
+          {
+            "id": "HALTERES_WINGS",
+            "desc": "\"ailes\" balanciers"
+          }
+        ]
+      },
+      {
+        "sub_category": "yeux",
+        "items": [
+          {
+            "id": "2_EYES",
+            "desc": "2 yeux composés"
+          },
+          {
+            "id": "5_EYES",
+            "desc": "5 yeux (2 yeux composés + 3 ocelles)"
+          }
+        ]
+      },
+      {
+        "sub_category": "couleur",
+        "items": [
+          {
+            "id": "COLOR_BLACK",
+            "desc": "couleur noire"
+          },
+          {
+            "id": "COLOR_BROWN",
+            "desc": "couleur brune"
+          },
+          {
+            "id": "COLOR_RED",
+            "desc": "couleur rouge"
+          },
+          {
+            "id": "COLOR_GREEN",
+            "desc": "couleur verte"
+          },
+          {
+            "id": "COLOR_BLUE",
+            "desc": "couleur bleue"
+          },
+          {
+            "id": "COLOR_YELLOW",
+            "desc": "couleur jaune"
+          }
+        ]
+      },
+      {
+        "sub_category": "trait distinctif",
+        "items": [
+          {
+            "id": "HAS_STINGER",
+            "desc": "un dard"
+          },
+          {
+            "id": "HAS_PINCERS",
+            "desc": "des pinces"
+          },
+          {
+            "id": "HAS_HORNS",
+            "desc": "des cornes"
+          },
+          {
+            "id": "NO_DISTINCTIVE_FEATURE",
+            "desc": "pas de trait distinctif"
+          }
+        ]
+      }
+    ],
+    "biological": [
+      {
+        "sub_category": "espérance de vie",
+        "items": [
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_1",
+            "desc": "expérance de vie de 1 jour"
+          },
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_5",
+            "desc": "expérance de vie de 5 jours"
+          },
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_10",
+            "desc": "expérance de vie de 10 jours"
+          },
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_20",
+            "desc": "expérance de vie de 20 jours"
+          },
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_30",
+            "desc": "expérance de vie de 1 mois"
+          },
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_90",
+            "desc": "expérance de vie de 3 mois"
+          },
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_180",
+            "desc": "expérance de vie de 6 mois"
+          },
+          {
+            "id": "LIFE_EXPECTANCY_DAYS_365",
+            "desc": "expérance de vie de 1 an"
+          }
+        ]
+      },
+      {
+        "sub_category": "régime alimentaire",
+        "items": [
+          {
+            "id": "HERBIVORE",
+            "desc": "herbivore"
+          },
+          {
+            "id": "CARNIVORE",
+            "desc": "carnivore"
+          },
+          {
+            "id": "OMNIVORE",
+            "desc": "omnivore"
+          },
+          {
+            "id": "HEMATOPHAGE",
+            "desc": "hematophage"
+          },
+          {
+            "id": "DETRITIVORE",
+            "desc": "detritivore"
+          },
+          {
+            "id": "SARPROPHAGE",
+            "desc": "sarprophage"
+          }
+        ]
+      },
+      {
+        "sub_category": "moyen de reproduction",
+        "items": [
+          {
+            "id": "OVIPAROUS",
+            "desc": "ovipare"
+          },
+          {
+            "id": "OVOVIVIPAROUS",
+            "desc": "ovovivipare"
+          },
+          {
+            "id": "VIVIPAROUS",
+            "desc": "VIVIVARE"
+          }
+        ]
+      },
+      {
+        "sub_category": "cycle de vie",
+        "items": [
+          {
+            "id": "COMPLETE_METAMORPHOSIS",
+            "desc": "métamorphose complète"
+          },
+          {
+            "id": "INCOMPLETE_METAMORPHOSIS",
+            "desc": "métamorphose imcomplète"
+          },
+          {
+            "id": "AMETABOLOUS_DEVELOPMENT",
+            "desc": "développement sans métamorphose"
+          }
+        ]
+      },
+      {
+        "sub_category": "habitat",
+        "items": [
+          {
+            "id": "FORESTS",
+            "desc": "forêts"
+          },
+          {
+            "id": "HUMID_ZONES",
+            "desc": "zones humides"
+          },
+          {
+            "id": "ARID_ZONES",
+            "desc": "zones arides"
+          },
+          {
+            "id": "GRASSLAND",
+            "desc": "prairies"
+          },
+          {
+            "id": "DOMESTIC_ZONES",
+            "desc": "zones domestiques"
+          }
+        ]
+      }
+    ],
+    "behavioral": [
+      {
+        "sub_category": "mode de déplacement",
+        "items": [
+          {
+            "id": "MOVE_FLYING",
+            "desc": "se déplace principalement en volant"
+          },
+          {
+            "id": "MOVE_WALKING",
+            "desc": "se déplace principalement en marchant"
+          },
+          {
+            "id": "MOVE_SWIMMING",
+            "desc": "se déplace principalement en nageant"
+          },
+          {
+            "id": "MOVE_JUMPING",
+            "desc": "se déplace principalement en sautant"
+          },
+          {
+            "id": "MOVE_CLIMBING",
+            "desc": "se déplace principalement en grimpant"
+          }
+        ]
+      },
+      {
+        "sub_category": "période d'activité",
+        "items": [
+          {
+            "id": "DIURNAL_ACTIVITY",
+            "desc": "actif de jour"
+          },
+          {
+            "id": "NOCTURNAL_ACTIVITY",
+            "desc": "actif de nuit"
+          }
+        ]
+      },
+      {
+        "sub_category": "comportement social",
+        "items": [
+          {
+            "id": "EUSOCIAL",
+            "desc": "organisation eusociale"
+          },
+          {
+            "id": "SUBSOCIAL",
+            "desc": "organisation subsociale"
+          },
+          {
+            "id": "SOLITARY",
+            "desc": "pas d'organisation sociale (solitaire)"
+          }
+        ]
+      },
+      {
+        "sub_category": "moyen de communication",
+        "items": [
+          {
+            "id": "CHEMICAL_COMMUNICATION",
+            "desc": "communication chimique"
+          },
+          {
+            "id": "ACOUSTIC_COMMUNICATION",
+            "desc": "communication acoutique"
+          },
+          {
+            "id": "TACTILE_COMMUNICATION",
+            "desc": "communication tactile"
+          },
+          {
+            "id": "VIBRATIONAL_COMMUNICATION",
+            "desc": "communication vibratoire"
+          },
+          {
+            "id": "VISUAL_COMMUNICATION",
+            "desc": "communication visuelle"
+          }
+        ]
+      }
+    ]
+  }
+}

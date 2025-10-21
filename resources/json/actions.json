@@ -1,0 +1,22 @@
+[
+    {
+        "id" : "SHAKE",
+        "name_displayed" : "Secouer",
+        "action_description" : "Vous secouez"
+    },
+    {
+        "id" : "CLIMB",
+        "name_displayed" : "Grimper",
+        "action_description" : "Vous grimpez à"
+    },
+    {
+        "id" : "OBSERVE",
+        "name_displayed" : "Observer",
+        "action_description" : "Vous observez"
+    },
+    {
+        "id" : "SEARCH",
+        "name_displayed" : "Fouiller",
+        "action_description" : "Vous fouillez"
+    }
+]
